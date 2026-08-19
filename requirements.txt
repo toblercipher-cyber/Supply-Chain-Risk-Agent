@@ -1,0 +1,41 @@
+# ===== Backend =====
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+python-multipart
+
+# ===== LangChain core + LangGraph =====
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# ===== LLM providers (your 3 keys) =====
+langchain-google-genai      # Gemini
+langchain-mistralai         # Mistral
+langchain-groq              # Groq
+
+# ===== Database (PostgreSQL) =====
+psycopg2-binary
+sqlalchemy
+
+# ===== RAG: document loading + chunking =====
+pypdf
+python-docx
+unstructured
+pandas
+
+# ===== RAG: embeddings + vector store =====
+chromadb
+sentence-transformers
+
+# ===== External APIs =====
+requests
+httpx
+
+# ===== Voice =====
+elevenlabs
+
+# ===== Utilities =====
+tenacity
